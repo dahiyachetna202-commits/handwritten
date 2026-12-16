@@ -1,0 +1,46 @@
+# Exact versions used to produce the numbers in the IJIES R1 manuscript.
+# Generated with `pip freeze` on the paper's reference machine
+# (Ubuntu 22.04 LTS, Python 3.11.9, CPU-only).
+captum==0.7.0
+contourpy==1.2.1
+cycler==0.12.1
+filelock==3.15.4
+fonttools==4.53.1
+fsspec==2024.6.1
+Jinja2==3.1.4
+joblib==1.4.2
+kiwisolver==1.4.5
+MarkupSafe==2.1.5
+matplotlib==3.8.4
+mpmath==1.3.0
+networkx==3.3
+numpy==1.26.4
+packaging==24.1
+pandas==2.2.2
+patsy==0.5.6
+pillow==10.4.0
+pyarrow==16.1.0
+pyparsing==3.1.2
+python-dateutil==2.9.0.post0
+pytorch-tabnet==4.1.0
+pytz==2024.1
+PyYAML==6.0.1
+rtdl==0.0.13
+scikit-learn==1.5.1
+scipy==1.13.1
+six==1.16.0
+statsmodels==0.14.2
+sympy==1.13.1
+tabpfn==2.0.3
+threadpoolctl==3.5.0
+torch==2.3.1
+torch-geometric==2.5.3
+tqdm==4.66.4
+typing_extensions==4.12.2
+tzdata==2024.1
+umap-learn==0.5.6
+xgboost==2.1.0
+
+# dev
+pytest==8.2.2
+ruff==0.5.5

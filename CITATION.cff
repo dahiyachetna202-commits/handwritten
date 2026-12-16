@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the paper and the software."
+title: "HW-SSDCL: Split-Space Decoupled Contrastive Graph Learning of Handwriting Characteristics"
+version: "1.0.0-ijies-r1"
+date-released: 2026-12-15
+authors:
+  - family-names: Dahiya
+    given-names: Chetna
+    affiliation: "Maharishi Markandeshwar (Deemed to be University), Mullana"
+    email: dahiyachetna2k24@gmail.com
+  - family-names: Bansal
+    given-names: Sandhya
+    affiliation: "Maharishi Markandeshwar Engineering College, Maharishi Markandeshwar (Deemed to be University), Mullana"
+license: MIT
+repository-code: "https://github.com/dahiyachetna/HW-SSDCL"
+url: "https://github.com/dahiyachetna/HW-SSDCL"
+doi: 10.5281/zenodo.14892156
+preferred-citation:
+  type: article
+  title: "Split-Space Decoupled Contrastive Graph Learning of Handwriting Characteristics for Label-Efficient and Explainable Detection of Alzheimer's and Parkinson's Disease"
+  authors:
+    - family-names: Dahiya
+      given-names: Chetna
+    - family-names: Bansal
+      given-names: Sandhya
+  journal: "International Journal of Intelligent Engineering and Systems"
+  year: 2026
+  volume: 19
+  issue: 6
+  doi: "10.22266/ijies20xx.xxxx.xx"
+keywords:
+  - handwriting-biomarkers
+  - graph-neural-networks
+  - contrastive-learning
+  - personalized-pagerank
+  - alzheimers-disease
+  - parkinsons-disease
+  - explainable-ai
+  - label-efficient-learning

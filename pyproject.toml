@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwssdcl"
+version = "1.0.0"
+description = "Split-Space Decoupled Contrastive Graph Learning of Handwriting Characteristics"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Chetna Dahiya", email = "dahiyachetna2k24@gmail.com" },
+    { name = "Sandhya Bansal" },
+]
+requires-python = ">=3.11,<3.13"
+keywords = [
+    "graph-neural-networks",
+    "contrastive-learning",
+    "handwriting-biomarkers",
+    "alzheimers-disease",
+    "parkinsons-disease",
+    "explainable-ai",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.26,<2.2",
+    "scipy>=1.11,<1.15",
+    "pandas>=2.1,<2.3",
+    "pyarrow>=14.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3,<1.7",
+    "torch>=2.1,<2.6",
+    "torch-geometric>=2.4",
+    "xgboost>=2.0,<3.0",
+    "statsmodels>=0.14",
+    "matplotlib>=3.8",
+    "umap-learn>=0.5.4",
+    "captum>=0.7",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+baselines = [
+    "pytorch-tabnet>=4.1",
+    "rtdl>=0.0.13",
+    "tabpfn>=2.0",
+]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/dahiyachetna/HW-SSDCL"
+Repository = "https://github.com/dahiyachetna/HW-SSDCL"
+Issues = "https://github.com/dahiyachetna/HW-SSDCL/issues"
+Archive = "https://doi.org/10.5281/zenodo.14892156"
+
+[project.scripts]
+hwssdcl-run = "hwssdcl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
