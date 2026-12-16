@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" stroke-width="1.2">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <style>
+      .block { fill: #ffffff; stroke: #1f4e79; stroke-width: 1.4; }
+      .ego   { fill: #eef5fb; }
+      .prop  { fill: #fdeeee; }
+      .head  { fill: #eef7ee; }
+      .label { font-weight: 600; fill: #1f4e79; }
+      .arrow { stroke: #333; stroke-width: 1.3; marker-end: url(#arrow); fill: none; }
+      .note  { font-size: 10.5px; fill: #555; }
+    </style>
+  </defs>
+
+  <text x="400" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e79">
+    HW-SSDCL framework: two stages, two gradient paths
+  </text>
+
+  <!-- Input: characteristics -->
+  <rect class="block" x="30" y="60" width="150" height="56" rx="8"/>
+  <text class="label" x="105" y="85" text-anchor="middle">Characteristics</text>
+  <text class="note"  x="105" y="104" text-anchor="middle">x_{i,t} ∈ ℝ¹⁸  (per task)</text>
+
+  <!-- Augmentation -->
+  <rect class="block" x="210" y="60" width="150" height="56" rx="8"/>
+  <text class="label" x="285" y="80" text-anchor="middle">Augmentation</text>
+  <text class="note"  x="285" y="98" text-anchor="middle">family mask, task/edge drop, jitter</text>
+
+  <!-- Ego encoder -->
+  <rect class="block ego" x="390" y="60" width="160" height="80" rx="8"/>
+  <text class="label" x="470" y="85" text-anchor="middle">Ego encoder f_θ</text>
+  <text class="note"  x="470" y="104" text-anchor="middle">u_{i,t} = f_θ(x̃_{i,t} ⊕ e_t)</text>
+  <text class="note"  x="470" y="122" text-anchor="middle">graph-free, unit normalised</text>
+
+  <!-- Propagation -->
+  <rect class="block prop" x="580" y="60" width="180" height="80" rx="8"/>
+  <text class="label" x="670" y="85" text-anchor="middle">PPR propagation Π_K</text>
+  <text class="note"  x="670" y="104" text-anchor="middle">H = Π_K U, α = 0.15, K = 20</text>
+  <text class="note"  x="670" y="122" text-anchor="middle">no trainable parameters</text>
+
+  <!-- Flow arrows (top row) -->
+  <path class="arrow" d="M 180 88 L 210 88"/>
+  <path class="arrow" d="M 360 88 L 390 88"/>
+  <path class="arrow" d="M 550 100 L 580 100"/>
+
+  <!-- Stage 1 branch -->
+  <text font-weight="700" x="30" y="190" fill="#c0504d">Stage 1: self-supervised (Algorithm 1 lines 1–8)</text>
+
+  <!-- Repulsion arrow from ego to decoupled loss -->
+  <rect class="block" x="390" y="200" width="160" height="56" rx="8"/>
+  <text class="label" x="470" y="225" text-anchor="middle">Repulsion L_r</text>
+  <text class="note"  x="470" y="244" text-anchor="middle">decoupled log-sum-exp in ego space</text>
+
+  <path class="arrow" d="M 470 140 L 470 200"/>
+  <text class="note" x="478" y="172">u   (no aggregation)</text>
+
+  <!-- Attraction arrow from propagated to attraction loss -->
+  <rect class="block" x="580" y="200" width="180" height="56" rx="8"/>
+  <text class="label" x="670" y="225" text-anchor="middle">Attraction L_a</text>
+  <text class="note"  x="670" y="244" text-anchor="middle">MSE between propagated views</text>
+
+  <path class="arrow" d="M 670 140 L 670 200"/>
+  <text class="note" x="678" y="172">h   (propagated)</text>
+
+  <!-- Objective -->
+  <rect class="block" x="480" y="285" width="200" height="40" rx="8"/>
+  <text class="label" x="580" y="310" text-anchor="middle">L_SSL = L_a + λ · L_r</text>
+  <path class="arrow" d="M 470 256 L 540 285"/>
+  <path class="arrow" d="M 670 256 L 620 285"/>
+
+  <!-- Stage 2 branch -->
+  <text font-weight="700" x="30" y="370" fill="#4e8b4e">Stage 2: supervised (Algorithm 1 lines 9–11)</text>
+
+  <rect class="block head" x="390" y="380" width="160" height="60" rx="8"/>
+  <text class="label" x="470" y="405" text-anchor="middle">Gated attention MIL</text>
+  <text class="note"  x="470" y="424" text-anchor="middle">a_{i,t} over task bag</text>
+
+  <rect class="block head" x="580" y="380" width="180" height="60" rx="8"/>
+  <text class="label" x="670" y="405" text-anchor="middle">Writer-level head</text>
+  <text class="note"  x="670" y="424" text-anchor="middle">ŷ_i = σ(ψᵀ z_i + b)</text>
+
+  <path class="arrow" d="M 550 410 L 580 410"/>
+  <path class="arrow" d="M 465 140 L 465 380"/>
+  <path class="arrow" d="M 670 140 L 670 380"/>
+
+  <!-- Inductive attachment -->
+  <rect class="block" x="30" y="440" width="320" height="80" rx="8"/>
+  <text class="label" x="190" y="465" text-anchor="middle">Inductive inference (Section 6.1)</text>
+  <text class="note"  x="190" y="486" text-anchor="middle">each test writer attaches alone, edges directed</text>
+  <text class="note"  x="190" y="503" text-anchor="middle">reference → test; invariance tested in test_inductive_invariance.py</text>
+
+  <!-- Legend / bracketed labels -->
+  <text class="note" x="400" y="546" text-anchor="middle">
+    Red = repulsion (ego). Green = attraction / classifier (propagated). Propositions 2, 3 and 5 live in src/hwssdcl/analysis/mechanism.py.
+  </text>
+</svg>
