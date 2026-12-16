@@ -2,10 +2,9 @@
 
 **Split-Space Decoupled Contrastive Graph Learning of Handwriting Characteristics for Label-Efficient and Explainable Detection of Alzheimer's and Parkinson's Disease**
 
-Public code accompanying the IJIES R1 manuscript (Paper ID 20266641). The release reproduces every table, figure and numerical claim of the paper on three freely downloadable cohorts covering two diseases and two devices.
 
-[![tests](https://github.com/dahiyachetna/HW-SSDCL/actions/workflows/tests.yml/badge.svg)](https://github.com/dahiyachetna/HW-SSDCL/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14892156.svg)](https://doi.org/10.5281/zenodo.14892156)
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 
