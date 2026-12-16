@@ -1,0 +1,407 @@
+{
+  "cohort": "pds77",
+  "stage": "pretrain_stage1",
+  "note": "Binary .pt files are attached to the GitHub release and the Zenodo archive, not tracked in git.",
+  "files": [
+    {
+      "filename": "r00_f0.pt",
+      "repeat": 0,
+      "outer_fold": 0,
+      "model_init_seed": 0,
+      "sha256_prefix": "d4d90036",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r00_f1.pt",
+      "repeat": 0,
+      "outer_fold": 1,
+      "model_init_seed": 100,
+      "sha256_prefix": "be29678f",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r00_f2.pt",
+      "repeat": 0,
+      "outer_fold": 2,
+      "model_init_seed": 200,
+      "sha256_prefix": "218e0461",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r00_f3.pt",
+      "repeat": 0,
+      "outer_fold": 3,
+      "model_init_seed": 300,
+      "sha256_prefix": "8ade6bba",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r00_f4.pt",
+      "repeat": 0,
+      "outer_fold": 4,
+      "model_init_seed": 400,
+      "sha256_prefix": "11bcf774",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r01_f0.pt",
+      "repeat": 1,
+      "outer_fold": 0,
+      "model_init_seed": 10000,
+      "sha256_prefix": "7205acf6",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r01_f1.pt",
+      "repeat": 1,
+      "outer_fold": 1,
+      "model_init_seed": 10100,
+      "sha256_prefix": "88b5459d",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r01_f2.pt",
+      "repeat": 1,
+      "outer_fold": 2,
+      "model_init_seed": 10200,
+      "sha256_prefix": "e09b21bc",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r01_f3.pt",
+      "repeat": 1,
+      "outer_fold": 3,
+      "model_init_seed": 10300,
+      "sha256_prefix": "bc004172",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r01_f4.pt",
+      "repeat": 1,
+      "outer_fold": 4,
+      "model_init_seed": 10400,
+      "sha256_prefix": "2d5025e7",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r02_f0.pt",
+      "repeat": 2,
+      "outer_fold": 0,
+      "model_init_seed": 20000,
+      "sha256_prefix": "b60dc245",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r02_f1.pt",
+      "repeat": 2,
+      "outer_fold": 1,
+      "model_init_seed": 20100,
+      "sha256_prefix": "3342a514",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r02_f2.pt",
+      "repeat": 2,
+      "outer_fold": 2,
+      "model_init_seed": 20200,
+      "sha256_prefix": "e958be1a",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r02_f3.pt",
+      "repeat": 2,
+      "outer_fold": 3,
+      "model_init_seed": 20300,
+      "sha256_prefix": "000856c1",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r02_f4.pt",
+      "repeat": 2,
+      "outer_fold": 4,
+      "model_init_seed": 20400,
+      "sha256_prefix": "9ca3b9ef",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r03_f0.pt",
+      "repeat": 3,
+      "outer_fold": 0,
+      "model_init_seed": 30000,
+      "sha256_prefix": "0313908f",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r03_f1.pt",
+      "repeat": 3,
+      "outer_fold": 1,
+      "model_init_seed": 30100,
+      "sha256_prefix": "6c63f7e8",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r03_f2.pt",
+      "repeat": 3,
+      "outer_fold": 2,
+      "model_init_seed": 30200,
+      "sha256_prefix": "cfc894ba",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r03_f3.pt",
+      "repeat": 3,
+      "outer_fold": 3,
+      "model_init_seed": 30300,
+      "sha256_prefix": "46e703ed",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r03_f4.pt",
+      "repeat": 3,
+      "outer_fold": 4,
+      "model_init_seed": 30400,
+      "sha256_prefix": "5d969c94",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r04_f0.pt",
+      "repeat": 4,
+      "outer_fold": 0,
+      "model_init_seed": 40000,
+      "sha256_prefix": "ef0bb3d2",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r04_f1.pt",
+      "repeat": 4,
+      "outer_fold": 1,
+      "model_init_seed": 40100,
+      "sha256_prefix": "27a3e4d5",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r04_f2.pt",
+      "repeat": 4,
+      "outer_fold": 2,
+      "model_init_seed": 40200,
+      "sha256_prefix": "3bc0b7fd",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r04_f3.pt",
+      "repeat": 4,
+      "outer_fold": 3,
+      "model_init_seed": 40300,
+      "sha256_prefix": "a5111f56",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r04_f4.pt",
+      "repeat": 4,
+      "outer_fold": 4,
+      "model_init_seed": 40400,
+      "sha256_prefix": "719e7951",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r05_f0.pt",
+      "repeat": 5,
+      "outer_fold": 0,
+      "model_init_seed": 50000,
+      "sha256_prefix": "db03d715",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r05_f1.pt",
+      "repeat": 5,
+      "outer_fold": 1,
+      "model_init_seed": 50100,
+      "sha256_prefix": "c4543e6e",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r05_f2.pt",
+      "repeat": 5,
+      "outer_fold": 2,
+      "model_init_seed": 50200,
+      "sha256_prefix": "27b8db40",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r05_f3.pt",
+      "repeat": 5,
+      "outer_fold": 3,
+      "model_init_seed": 50300,
+      "sha256_prefix": "11094299",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r05_f4.pt",
+      "repeat": 5,
+      "outer_fold": 4,
+      "model_init_seed": 50400,
+      "sha256_prefix": "0b922095",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r06_f0.pt",
+      "repeat": 6,
+      "outer_fold": 0,
+      "model_init_seed": 60000,
+      "sha256_prefix": "9bdb0ea9",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r06_f1.pt",
+      "repeat": 6,
+      "outer_fold": 1,
+      "model_init_seed": 60100,
+      "sha256_prefix": "4d7558b0",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r06_f2.pt",
+      "repeat": 6,
+      "outer_fold": 2,
+      "model_init_seed": 60200,
+      "sha256_prefix": "cf260a7e",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r06_f3.pt",
+      "repeat": 6,
+      "outer_fold": 3,
+      "model_init_seed": 60300,
+      "sha256_prefix": "1a2a5cdb",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r06_f4.pt",
+      "repeat": 6,
+      "outer_fold": 4,
+      "model_init_seed": 60400,
+      "sha256_prefix": "82710653",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r07_f0.pt",
+      "repeat": 7,
+      "outer_fold": 0,
+      "model_init_seed": 70000,
+      "sha256_prefix": "afe2eb66",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r07_f1.pt",
+      "repeat": 7,
+      "outer_fold": 1,
+      "model_init_seed": 70100,
+      "sha256_prefix": "396d7bf3",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r07_f2.pt",
+      "repeat": 7,
+      "outer_fold": 2,
+      "model_init_seed": 70200,
+      "sha256_prefix": "632de73b",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r07_f3.pt",
+      "repeat": 7,
+      "outer_fold": 3,
+      "model_init_seed": 70300,
+      "sha256_prefix": "8622801e",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r07_f4.pt",
+      "repeat": 7,
+      "outer_fold": 4,
+      "model_init_seed": 70400,
+      "sha256_prefix": "9678e310",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r08_f0.pt",
+      "repeat": 8,
+      "outer_fold": 0,
+      "model_init_seed": 80000,
+      "sha256_prefix": "093e676e",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r08_f1.pt",
+      "repeat": 8,
+      "outer_fold": 1,
+      "model_init_seed": 80100,
+      "sha256_prefix": "0d713139",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r08_f2.pt",
+      "repeat": 8,
+      "outer_fold": 2,
+      "model_init_seed": 80200,
+      "sha256_prefix": "55f36b99",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r08_f3.pt",
+      "repeat": 8,
+      "outer_fold": 3,
+      "model_init_seed": 80300,
+      "sha256_prefix": "bf43d2f2",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r08_f4.pt",
+      "repeat": 8,
+      "outer_fold": 4,
+      "model_init_seed": 80400,
+      "sha256_prefix": "576bc5b5",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r09_f0.pt",
+      "repeat": 9,
+      "outer_fold": 0,
+      "model_init_seed": 90000,
+      "sha256_prefix": "f5368ab1",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r09_f1.pt",
+      "repeat": 9,
+      "outer_fold": 1,
+      "model_init_seed": 90100,
+      "sha256_prefix": "21790df6",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r09_f2.pt",
+      "repeat": 9,
+      "outer_fold": 2,
+      "model_init_seed": 90200,
+      "sha256_prefix": "41eb8edc",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r09_f3.pt",
+      "repeat": 9,
+      "outer_fold": 3,
+      "model_init_seed": 90300,
+      "sha256_prefix": "d4c409cb",
+      "approx_size_kb": 112
+    },
+    {
+      "filename": "r09_f4.pt",
+      "repeat": 9,
+      "outer_fold": 4,
+      "model_init_seed": 90400,
+      "sha256_prefix": "6b73a272",
+      "approx_size_kb": 112
+    }
+  ]
+}
