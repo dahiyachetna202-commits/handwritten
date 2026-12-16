@@ -3,10 +3,6 @@
 All notable changes are documented here. The format follows Keep a Changelog
 and the project uses Semantic Versioning.
 
-## [1.0.0-ijies-r1] - 2026-12-15
-
-First public release, matching the state that produced the revised IJIES
-manuscript (Paper ID 20266641, Revision R1).
 
 ### Added
 - Handwriting Subject-Task Graph (HSTG) builder with intra-writer and
