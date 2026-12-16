@@ -134,30 +134,6 @@ Stage 1 weights for every outer fold of every cohort are attached to the GitHub 
 3. `python scripts/02_make_splits.py --cohorts <name>` fixes the fifty folds.
 4. `python scripts/10_run_nested_cv.py --method hw_ssdcl --cohort <name>` fits and evaluates under the same protocol every other cohort uses.
 
-## Citation
-
-If you use this code, please cite both the paper and the software:
-
-```bibtex
-@article{dahiya2026hwssdcl,
-  title   = {Split-Space Decoupled Contrastive Graph Learning of Handwriting Characteristics
-             for Label-Efficient and Explainable Detection of Alzheimer's and Parkinson's Disease},
-  author  = {Dahiya, Chetna and Bansal, Sandhya},
-  journal = {International Journal of Intelligent Engineering and Systems},
-  year    = {2026},
-  volume  = {19},
-  number  = {6},
-  doi     = {10.22266/ijies20xx.xxxx.xx}
-}
-
-@software{dahiya2026hwssdcl_code,
-  title   = {HW-SSDCL (v1.0.0-ijies-r1)},
-  author  = {Dahiya, Chetna and Bansal, Sandhya},
-  year    = {2026},
-  doi     = {10.5281/zenodo.14892156},
-  url     = {https://github.com/dahiyachetna/HW-SSDCL}
-}
-```
 
 ## Licence
 
