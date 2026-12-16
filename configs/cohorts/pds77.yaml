@@ -1,0 +1,23 @@
+extends: ../default.yaml
+cohort:
+  name: pds77
+  disease: parkinsons
+  device: digitizing_tablet
+  source:
+    citation: "Isenkul, Sakar, Kursun, 2014; UCI ML Repository (doi:10.24432/C5Q01S)"
+    url: "https://archive.ics.uci.edu/dataset/395/parkinson+disease+spiral+drawings+using+digitized+graphics+tablet"
+    licence: "CC BY 4.0"
+  writers:
+    total: 77
+    patients: 62
+    controls: 15
+  tasks:
+    count: 3
+    labels: [sst, dst, stcp]       # static spiral, dynamic spiral, stability test
+  families_available: [temporal, on_paper_kinematics, in_air_kinematics,
+                       pressure, tremor, spatial_fluency]   # all six
+  graph:
+    k_neighbours: 10
+    intra_weight: 0.5
+    similarity: cosine
+  processed_file: data/processed/pds77_characteristics.parquet

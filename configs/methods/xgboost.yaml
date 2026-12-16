@@ -1,0 +1,13 @@
+# XGBoost (gradient boosting)
+extends: ../default.yaml
+method:
+  name: xgboost
+  class: "hwssdcl.baselines.classical.xgboost:XGBoostDetector"
+  family: classical
+  display: "XGBoost (gradient boosting)"
+  search_space: ../search_spaces/classical.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector
+  extras:
+    objective: binary:logistic

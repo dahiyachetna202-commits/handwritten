@@ -1,0 +1,13 @@
+# TabPFN tabular foundation model [Hollmann et al., 2025]
+extends: ../default.yaml
+method:
+  name: tabpfn
+  class: "hwssdcl.baselines.recent_handwriting.tabpfn_wrapper:TabPFNDetector"
+  family: recent_handwriting
+  display: "TabPFN tabular foundation model [Hollmann et al., 2025]"
+  search_space: ../search_spaces/ensembles_recent.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector
+  extras:
+    no_tuning: true

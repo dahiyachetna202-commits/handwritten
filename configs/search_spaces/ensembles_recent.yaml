@@ -1,0 +1,22 @@
+# Recent handwriting / small-data methods on the flat vector,
+# re-implemented from their published descriptions.
+n_configs: 40
+spaces:
+  stacking_mitra2024:
+    base_learners: [random_forest, xgboost, svm_rbf]
+    meta_learner: logreg
+    meta_C: {low: 1.0e-3, high: 1.0e3, log: true}
+  fuzzy_hybrid_ulrehman2025:
+    n_clusters:  {low: 2, high: 8, int: true}
+    fuzzifier:   {low: 1.5, high: 3.0}
+    base: xgboost
+  xai_boosting_ho2025:
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    max_bins:     {low: 32, high: 256, int: true}
+    interactions: {choices: [0, 10, 25]}
+  lora_moe_wang2026:
+    n_experts: {low: 2,  high: 8,  int: true}
+    lora_rank: {low: 2,  high: 16, int: true}
+    hidden_dim:{low: 64, high: 256, int: true}
+    dropout:   {low: 0.0, high: 0.5}

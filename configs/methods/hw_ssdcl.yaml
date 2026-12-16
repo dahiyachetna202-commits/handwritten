@@ -1,0 +1,13 @@
+# HW-SSDCL (proposed)
+extends: ../default.yaml
+method:
+  name: hw_ssdcl
+  class: "hwssdcl.models.hw_ssdcl:HWSSDCLDetector"
+  family: proposed
+  display: "HW-SSDCL (proposed)"
+  search_space: ../search_spaces/hw_ssdcl.yaml
+  uses_graph: true
+  uses_stage1: true
+  readout: gated_attention_mil
+  extras:
+    readout: gated_attention_mil

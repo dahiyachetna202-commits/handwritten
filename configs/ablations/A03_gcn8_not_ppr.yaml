@@ -1,0 +1,8 @@
+# Ablation variant: Eight-layer GCN, not PPR
+extends: ../methods/hw_ssdcl.yaml
+ablation:
+  tag: A03
+  description: "Eight-layer GCN, not PPR"
+  overrides:
+    propagator: "gcn"
+    layers: 8

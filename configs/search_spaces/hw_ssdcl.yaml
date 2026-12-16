@@ -1,0 +1,40 @@
+# HW-SSDCL random-search grid (Section 6.2 of the paper).
+n_configs: 40
+budget:
+  stage1_epochs: 500
+  stage2_epochs: 200
+  stage1_stopping:
+    rule: loss_plateau
+    delta: 1.0e-4
+    patience_epochs: 50
+  stage2_stopping:
+    rule: early_stopping
+    patience_epochs: 20
+optimizer:
+  name: adam
+  learning_rate: 1.0e-3
+  weight_decay:  1.0e-5
+spaces:
+  # Paired (alpha, K) choices admitted by Proposition 3.
+  alpha_K_pairs:
+    - {alpha: 0.10, K: 35}
+    - {alpha: 0.15, K: 20}
+    - {alpha: 0.20, K: 13}
+  tau_r: {choices: [0.2, 0.5, 1.0]}
+  lambda: {choices: [0.5, 1.0, 2.0]}
+  k_neighbours: {choices: [5, 10, 15]}
+  omega: {choices: [0.25, 0.5, 1.0]}
+  p_family_mask: {low: 0.1, high: 0.3}
+  p_task_drop:   {low: 0.1, high: 0.3}
+  p_edge_drop:   {low: 0.1, high: 0.3}
+  sigma: {choices: [0.00, 0.05, 0.10]}
+architecture:
+  encoder:
+    depth: 2
+    width: 128
+    output_dim: 64
+  task_embedding_dim: 16
+  projection_head:
+    depth: 2
+    hidden: 128
+    output_dim: 64

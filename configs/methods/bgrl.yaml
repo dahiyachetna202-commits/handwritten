@@ -1,0 +1,11 @@
+# BGRL [Thakoor et al., 2022]
+extends: ../default.yaml
+method:
+  name: bgrl
+  class: "hwssdcl.baselines.gcl.bgrl:BGRLDetector"
+  family: gcl
+  display: "BGRL [Thakoor et al., 2022]"
+  search_space: ../search_spaces/gcl_selfsupervised.yaml
+  uses_graph: true
+  uses_stage1: true
+  readout: gated_attention_mil

@@ -1,0 +1,11 @@
+# Graph convolutional network [Kipf & Welling, 2017]
+extends: ../default.yaml
+method:
+  name: gcn
+  class: "hwssdcl.baselines.gnn_supervised.gcn:GCNDetector"
+  family: gnn_supervised
+  display: "Graph convolutional network [Kipf & Welling, 2017]"
+  search_space: ../search_spaces/gnn_supervised.yaml
+  uses_graph: true
+  uses_stage1: false
+  readout: gated_attention_mil

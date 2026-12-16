@@ -1,0 +1,9 @@
+extends: ../methods/hw_ssdcl.yaml
+sensitivity:
+  axis: k_neighbours
+  values: [5, 10, 15, 20]
+  reference: 10
+expected_at_values:
+  darwin:    {5: 88.6, 15: 89.1, 20: 88.7}
+  pds77:     {5: 85.2, 15: 85.8, 20: 85.5}
+  newhandpd: {5: 84.6, 15: 85.1, 20: 84.8}

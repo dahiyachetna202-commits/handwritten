@@ -1,0 +1,9 @@
+extends: ../methods/hw_ssdcl.yaml
+sensitivity:
+  axis: similarity_metric
+  values: [cosine, euclidean]
+  reference: cosine
+expected_at_values:
+  darwin:    {euclidean: 88.5}
+  pds77:     {euclidean: 85.3}
+  newhandpd: {euclidean: 84.5}

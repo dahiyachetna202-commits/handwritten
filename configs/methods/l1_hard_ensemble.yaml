@@ -1,0 +1,13 @@
+# L1 feature selection + hard-voting ensemble
+extends: ../default.yaml
+method:
+  name: l1_hard_ensemble
+  class: "hwssdcl.baselines.classical.l1_hard_ensemble:L1HardEnsemble"
+  family: classical
+  display: "L1 feature selection + hard-voting ensemble"
+  search_space: ../search_spaces/classical.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector
+  extras:
+    ensemble_size: 10

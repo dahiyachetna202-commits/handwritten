@@ -1,0 +1,11 @@
+# LoRA mixture of experts [Wang et al., 2026]
+extends: ../default.yaml
+method:
+  name: lora_moe_wang2026
+  class: "hwssdcl.baselines.recent_handwriting.lora_moe:LoRAMoEWang2026"
+  family: recent_handwriting
+  display: "LoRA mixture of experts [Wang et al., 2026]"
+  search_space: ../search_spaces/ensembles_recent.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

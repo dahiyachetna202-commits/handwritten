@@ -1,0 +1,11 @@
+# Random forest
+extends: ../default.yaml
+method:
+  name: random_forest
+  class: "hwssdcl.baselines.classical.random_forest:RandomForestDetector"
+  family: classical
+  display: "Random forest"
+  search_space: ../search_spaces/classical.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

@@ -1,0 +1,15 @@
+extends: ../methods/hw_ssdcl.yaml
+transfer:
+  mode: device_shift
+  source_cohort: newhandpd
+  target_cohort: pds77
+  encoder: source_fold
+  robust_scaler: source
+  unseen_task_rule: mean_source_task_embedding
+  equivalent_tasks:
+    spiral1: sst
+    spiral2: dst
+  inductive: strict
+expected:
+  balanced_accuracy: 73.8
+  cluster_bootstrap_95ci: [1.4, 8.4]

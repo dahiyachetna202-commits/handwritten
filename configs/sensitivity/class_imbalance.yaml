@@ -1,0 +1,14 @@
+extends: ../methods/hw_ssdcl.yaml
+sensitivity:
+  axis: class_imbalance_controls
+  variants:
+    patients_subsampled_to_controls:
+      apply_to: [pds77]
+    threshold_tuned_on_inner:
+      threshold: inner_validation_argmax_bacc
+    no_class_weighting:
+      class_weight: null
+expected_margins_after_combined:
+  darwin:    1.7
+  pds77:     0.8
+  newhandpd: 1.9

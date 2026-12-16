@@ -1,0 +1,22 @@
+# Statistical tests used in Section 7.1 and the response letter.
+statistics:
+  primary:
+    name: writer_level_cluster_bootstrap
+    n_resamples: 10000
+    carry_repeats_with_writer: true
+    estimand: "difference in balanced accuracy on fresh writer sample, conditional on 50 training sets"
+  auroc:
+    name: delong
+    one_score_per_writer: true     # mean of a writer's 10 out-of-fold probabilities
+  complement_1:
+    name: wilcoxon_signed_rank
+    paired_fold_scores: 50
+    correction: holm
+    note: "treats overlapping folds as independent; optimistic"
+  complement_2:
+    name: nadeau_bengio_corrected_resampled_t
+    variance_term: "1/50 + 1/4"
+    note: "train-test ratio dominates; conservative"
+  friedman:
+    reported: false
+    note: "three datasets give it almost no power"

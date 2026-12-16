@@ -1,0 +1,11 @@
+# TabNet [Arik & Pfister, 2021]
+extends: ../default.yaml
+method:
+  name: tabnet
+  class: "hwssdcl.baselines.deep_flat.tabnet:TabNetDetector"
+  family: deep_flat
+  display: "TabNet [Arik & Pfister, 2021]"
+  search_space: ../search_spaces/deep_flat.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

@@ -1,0 +1,21 @@
+# Strictly nested writer-level cross-validation (Algorithm 2 of the paper).
+protocol:
+  name: nested_cv_writer_level
+  repeats: 10
+  outer_folds: 5            # five rather than ten is forced by PDS-77 (15 controls)
+  inner_folds: 5
+  stratify_by: label
+  unit: writer              # every task of a writer stays in one fold
+  random_search:
+    n_configs: 40
+    selection_metric: balanced_accuracy
+    selection_split: inner_validation
+  early_stopping:
+    patience_epochs: 20
+    metric: balanced_accuracy
+  refit:
+    median_epoch: true      # the median selected epoch is reused when refitting on Tr
+  calibration:
+    method: temperature_scaling
+    fit_on: inner_validation_predictions
+  decision_threshold: 0.5

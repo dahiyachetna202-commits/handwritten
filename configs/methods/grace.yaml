@@ -1,0 +1,11 @@
+# GRACE [Zhu et al., 2020]
+extends: ../default.yaml
+method:
+  name: grace
+  class: "hwssdcl.baselines.gcl.grace:GRACEDetector"
+  family: gcl
+  display: "GRACE [Zhu et al., 2020]"
+  search_space: ../search_spaces/gcl_selfsupervised.yaml
+  uses_graph: true
+  uses_stage1: true
+  readout: gated_attention_mil

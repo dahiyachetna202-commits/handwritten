@@ -1,0 +1,24 @@
+extends: ../default.yaml
+cohort:
+  name: darwin
+  disease: alzheimers
+  device: tablet_and_inking_pen
+  source:
+    citation: "Cilia et al., EAAI, 2022; UCI ML Repository (doi:10.24432/C55D0K)"
+    url: "https://archive.ics.uci.edu/dataset/732/darwin"
+    licence: "CC BY 4.0"
+  writers:
+    total: 174
+    patients: 89
+    controls: 85
+  tasks:
+    count: 25
+    labels: [t01, t02, t03, t04, t05, t06, t07, t08, t09, t10, t11, t12, t13,
+             t14, t15, t16, t17, t18, t19, t20, t21, t22, t23, t24, t25]
+  families_available: [temporal, on_paper_kinematics, in_air_kinematics,
+                       pressure, tremor, spatial_fluency]   # all six
+  graph:
+    k_neighbours: 10
+    intra_weight: 0.5
+    similarity: cosine
+  processed_file: data/processed/darwin_characteristics.parquet

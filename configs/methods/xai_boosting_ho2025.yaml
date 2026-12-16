@@ -1,0 +1,11 @@
+# Explainable boosting [Ho et al., 2025]
+extends: ../default.yaml
+method:
+  name: xai_boosting_ho2025
+  class: "hwssdcl.baselines.recent_handwriting.xai_boosting:XAIBoostingHo2025"
+  family: recent_handwriting
+  display: "Explainable boosting [Ho et al., 2025]"
+  search_space: ../search_spaces/ensembles_recent.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

@@ -1,0 +1,11 @@
+# Stacking ensemble [Mitra & Ul Rehman, 2024]
+extends: ../default.yaml
+method:
+  name: stacking_mitra2024
+  class: "hwssdcl.baselines.recent_handwriting.stacking:StackingMitra2024"
+  family: recent_handwriting
+  display: "Stacking ensemble [Mitra & Ul Rehman, 2024]"
+  search_space: ../search_spaces/ensembles_recent.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

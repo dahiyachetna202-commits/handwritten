@@ -1,0 +1,18 @@
+# Cross-disease transfer: pretrain on both Parkinson's cohorts, probe DARWIN.
+extends: ../methods/hw_ssdcl.yaml
+transfer:
+  mode: cross_disease
+  source_cohorts: [pds77, newhandpd]
+  target_cohort: darwin
+  stage1: shared_encoder
+  probe: linear
+  label_fractions: [0.10, 0.25, 0.50, 1.00]
+  encoder: source_fold
+  unseen_task_rule: mean_source_task_embedding
+expected:
+  auroc_transferred_100: 0.908
+  auroc_in_domain:       0.940
+  flat_vector_floor:     0.873
+  random_encoder_floor:  0.869
+  gap_closed_flat:       52
+  gap_closed_random:     55

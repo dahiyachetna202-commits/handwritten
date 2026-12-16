@@ -1,0 +1,29 @@
+# Deep models on the flat writer vector (450-dim after concatenation).
+n_configs: 40
+budget:
+  epochs: 300
+  early_stopping_patience: 20
+optimizer:
+  name: adam
+  learning_rate: {low: 1.0e-4, high: 1.0e-2, log: true}
+  weight_decay:  {low: 1.0e-6, high: 1.0e-3, log: true}
+spaces:
+  mlp_flat:
+    width:   {low: 64, high: 512, int: true}
+    depth:   {low: 1,  high: 4,   int: true}
+    dropout: {low: 0.0, high: 0.5}
+  cnn1d:
+    channels:     {low: 16, high: 128, int: true}
+    kernel_size:  {choices: [3, 5, 7]}
+    depth:        {low: 1,  high: 4,   int: true}
+    dropout:      {low: 0.0, high: 0.5}
+  tabnet:
+    n_d:       {low: 8,  high: 64, int: true}
+    n_steps:   {low: 3,  high: 10, int: true}
+    gamma:     {low: 1.0, high: 2.0}
+    lambda_sparse: {low: 1.0e-4, high: 1.0e-2, log: true}
+  ft_transformer:
+    d_token:    {choices: [64, 96, 128, 192]}
+    n_blocks:   {low: 1, high: 4, int: true}
+    attention_dropout: {low: 0.0, high: 0.4}
+    ffn_dropout:       {low: 0.0, high: 0.4}

@@ -1,0 +1,11 @@
+# Flat multilayer perceptron
+extends: ../default.yaml
+method:
+  name: mlp_flat
+  class: "hwssdcl.baselines.deep_flat.mlp:MLPFlatDetector"
+  family: deep_flat
+  display: "Flat multilayer perceptron"
+  search_space: ../search_spaces/deep_flat.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

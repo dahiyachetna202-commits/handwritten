@@ -1,0 +1,9 @@
+extends: ../methods/hw_ssdcl.yaml
+sensitivity:
+  axis: neighbour_rule
+  values: [symmetrized, mutual]
+  reference: symmetrized
+expected_at_values:
+  darwin:    {mutual: 88.8}
+  pds77:     {mutual: 85.4}
+  newhandpd: {mutual: 84.7}

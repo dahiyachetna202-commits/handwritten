@@ -1,0 +1,43 @@
+# Self-supervised graph contrastive learning on the HSTG.
+# Covers DGI, GRACE, GRACE+DCL, BGRL, SUGRL, ReGCL, PiGCL, G2CL, DGCN+GD.
+n_configs: 40
+budget:
+  stage1_epochs: 500
+  stage2_epochs: 200
+  stage1_stopping:
+    rule: loss_plateau
+    delta: 1.0e-4
+    patience_epochs: 50
+  stage2_stopping:
+    rule: early_stopping
+    patience_epochs: 20
+optimizer:
+  name: adam
+  learning_rate: {low: 1.0e-4, high: 1.0e-2, log: true}
+  weight_decay:  {low: 1.0e-6, high: 1.0e-3, log: true}
+augmentation:
+  p_edge_drop: {low: 0.1, high: 0.3}
+  p_node_drop: {low: 0.1, high: 0.3}
+  jitter_sigma:{choices: [0.00, 0.05, 0.10]}
+spaces:
+  dgi:
+    temperature: {low: 0.1, high: 1.0, log: true}
+  grace:
+    temperature: {low: 0.1, high: 1.0, log: true}
+  grace_dcl:
+    temperature: {low: 0.1, high: 1.0, log: true}
+    decoupled: true
+  bgrl:
+    ema_rate:    {low: 0.90, high: 0.99}
+  sugrl:
+    margin:      {low: 0.1, high: 1.0}
+  regcl:
+    temperature: {low: 0.1, high: 1.0, log: true}
+    rewire_rate: {low: 0.1, high: 0.5}
+  pigcl:
+    conflict_threshold: {low: 0.05, high: 0.25}
+  g2cl:
+    gradient_guided_rate: {low: 0.1, high: 0.5}
+  dgcn_gd:
+    temperature: {low: 0.1, high: 1.0, log: true}
+    group_size:  {choices: [2, 4, 8]}

@@ -1,0 +1,10 @@
+# Hierarchical seed schedule shared by every method.
+# r = repeat index (0..9), f = outer fold (0..4), c = configuration index (0..39)
+seeds:
+  outer_split:    "r"
+  inner_split:    "1000 * r + f"
+  model_init:     "10000 * r + 100 * f + c"
+  config_sampling:"500000 + r"
+  bootstrap:       20260001         # 10,000 writer resamples
+  deterministic_pytorch: true
+  numpy_random_state: "r * 101 + f"

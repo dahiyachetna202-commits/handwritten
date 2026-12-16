@@ -1,0 +1,7 @@
+# Ablation variant: InfoNCE, not decoupled
+extends: ../methods/hw_ssdcl.yaml
+ablation:
+  tag: A02
+  description: "InfoNCE, not decoupled"
+  overrides:
+    loss: "infonce"

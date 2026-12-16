@@ -1,0 +1,11 @@
+# Logistic regression (balanced)
+extends: ../default.yaml
+method:
+  name: logreg
+  class: "hwssdcl.baselines.classical.logreg:LogRegDetector"
+  family: classical
+  display: "Logistic regression (balanced)"
+  search_space: ../search_spaces/classical.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

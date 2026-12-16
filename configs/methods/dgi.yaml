@@ -1,0 +1,11 @@
+# Deep graph infomax [Velickovic et al., 2019]
+extends: ../default.yaml
+method:
+  name: dgi
+  class: "hwssdcl.baselines.gcl.dgi:DGIDetector"
+  family: gcl
+  display: "Deep graph infomax [Velickovic et al., 2019]"
+  search_space: ../search_spaces/gcl_selfsupervised.yaml
+  uses_graph: true
+  uses_stage1: true
+  readout: gated_attention_mil

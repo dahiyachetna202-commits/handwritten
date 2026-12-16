@@ -1,0 +1,9 @@
+extends: ../methods/hw_ssdcl.yaml
+sensitivity:
+  axis: intra_weight
+  values: [0.25, 0.5, 1.0]
+  reference: 0.5
+expected_at_values:
+  darwin:    {0.25: 88.9, 1.0: 89.0}
+  pds77:     {0.25: 85.7, 1.0: 85.6}
+  newhandpd: {0.25: 84.9, 1.0: 84.8}

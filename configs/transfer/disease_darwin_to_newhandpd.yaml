@@ -1,0 +1,16 @@
+extends: ../methods/hw_ssdcl.yaml
+transfer:
+  mode: cross_disease
+  source_cohorts: [darwin]
+  target_cohort: newhandpd
+  stage1: shared_encoder
+  probe: linear
+  label_fractions: [0.10, 0.25, 0.50, 1.00]
+  encoder: source_fold
+expected:
+  auroc_transferred_100: 0.870
+  auroc_in_domain:       0.905
+  flat_vector_floor:     0.833
+  random_encoder_floor:  0.825
+  gap_closed_flat:       51
+  gap_closed_random:     56

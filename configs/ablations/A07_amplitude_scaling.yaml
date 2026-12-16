@@ -1,0 +1,8 @@
+# Ablation variant: Amplitude scaling added
+extends: ../methods/hw_ssdcl.yaml
+ablation:
+  tag: A07
+  description: "Amplitude scaling added"
+  overrides:
+    augmentation.amplitude_scaling: true
+    augmentation.time_warping: false

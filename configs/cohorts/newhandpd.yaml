@@ -1,0 +1,29 @@
+extends: ../default.yaml
+cohort:
+  name: newhandpd
+  disease: parkinsons
+  device: smart_pen
+  source:
+    citation: "Pereira et al., AI in Medicine, 2018"
+    url: "https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/"
+    licence: "No onward-redistribution licence; users regenerate characteristics."
+  writers:
+    total: 66
+    patients: 31
+    controls: 35
+  tasks:
+    count: 12
+    labels: [spiral1, spiral2, spiral3, spiral4,
+             meander1, meander2, meander3, meander4,
+             circle1, circle2, diadochokinesis, free_drawing]
+  families_available: [on_paper_kinematics, pressure, tremor]   # three
+  graph:
+    k_neighbours: 10
+    intra_weight: 0.5
+    similarity: cosine
+  processed_file: data/processed/newhandpd/characteristics.parquet
+  notes: |
+    The smart-pen records grip axial force and triaxial acceleration but no
+    pen position, so temporal, in-air kinematic and spatial-fluency families
+    are not recoverable and are masked rather than imputed. See Section 3.2
+    of the paper.

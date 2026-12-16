@@ -1,0 +1,13 @@
+# Support vector machine, RBF kernel
+extends: ../default.yaml
+method:
+  name: svm_rbf
+  class: "hwssdcl.baselines.classical.svm:SVMDetector"
+  family: classical
+  display: "Support vector machine, RBF kernel"
+  search_space: ../search_spaces/classical.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector
+  extras:
+    kernel: rbf

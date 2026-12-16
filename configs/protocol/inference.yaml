@@ -1,0 +1,12 @@
+# Inductive inference on new writers.
+# Each test writer attaches to its OWN augmented copy of the reference graph,
+# with directed reference-to-test edges only (Section 6.1 of the paper).
+inference:
+  attachment: per_writer
+  edge_direction: reference_to_test
+  test_to_test_paths: forbidden
+  normalisation:
+    test_rows: by_test_node_degree
+    reference_rows: unchanged
+  invariance_check:
+    tolerance_abs: 1.0e-6     # probability difference between batch and one-at-a-time

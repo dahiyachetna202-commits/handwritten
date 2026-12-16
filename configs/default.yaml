@@ -1,0 +1,39 @@
+# Global defaults. Any other config inherits from this via the `extends` key.
+paths:
+  data_root: data
+  processed: data/processed
+  splits: splits
+  results: results
+  checkpoints: checkpoints
+  tables: tables
+  figures: figures
+
+device: cpu            # training runs on CPU; CUDA is used only if explicitly requested
+num_workers: 0
+pin_memory: false
+
+logging:
+  level: INFO
+  rotate_mb: 50
+  dir: results/logs
+
+determinism:
+  python_hash_seed: 0
+  cublas_workspace_config: ":4096:8"
+  torch_deterministic: true
+
+# Shared characteristic definitions (DARWIN protocol, 18 characteristics in 6 families).
+characteristics:
+  families:
+    - temporal
+    - on_paper_kinematics
+    - in_air_kinematics
+    - pressure
+    - tremor
+    - spatial_fluency
+  per_task: 18
+
+preprocessing:
+  log_transform_times_counts: true
+  robust_scale: true          # fit on training writers only, per fold
+  winsorize_iqr: 5.0

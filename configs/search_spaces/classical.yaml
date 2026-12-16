@@ -1,0 +1,26 @@
+# Random-search spaces for classical models on the flat writer vector.
+# 40 configurations sampled per outer fold (shared by every tunable method).
+n_configs: 40
+log_space_defaults: true
+spaces:
+  logreg:
+    C: {low: 1.0e-3, high: 1.0e3, log: true}
+    class_weight: [balanced]
+  svm_rbf:
+    C:     {low: 1.0e-3, high: 1.0e3, log: true}
+    gamma: {low: 1.0e-4, high: 1.0e1, log: true}
+    class_weight: [balanced]
+  random_forest:
+    n_estimators: {low: 100, high: 1000, int: true}
+    max_depth:    {low: 2,   high: 10, int: true}
+    class_weight: [balanced, balanced_subsample]
+  xgboost:
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    max_depth:    {low: 2,   high: 10, int: true}
+    learning_rate:{low: 1.0e-3, high: 0.3, log: true}
+    subsample:    {low: 0.5, high: 1.0}
+  l1_hard_ensemble:
+    base: xgboost
+    l1_strength: {low: 1.0e-3, high: 10, log: true}
+    ensemble_size: 10

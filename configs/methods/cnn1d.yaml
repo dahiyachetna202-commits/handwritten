@@ -1,0 +1,11 @@
+# One-dimensional convolutional network
+extends: ../default.yaml
+method:
+  name: cnn1d
+  class: "hwssdcl.baselines.deep_flat.cnn1d:CNN1DDetector"
+  family: deep_flat
+  display: "One-dimensional convolutional network"
+  search_space: ../search_spaces/deep_flat.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

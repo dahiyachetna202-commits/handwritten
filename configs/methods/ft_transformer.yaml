@@ -1,0 +1,11 @@
+# FT-Transformer [Gorishniy et al., 2021]
+extends: ../default.yaml
+method:
+  name: ft_transformer
+  class: "hwssdcl.baselines.deep_flat.ft_transformer:FTTransformerDetector"
+  family: deep_flat
+  display: "FT-Transformer [Gorishniy et al., 2021]"
+  search_space: ../search_spaces/deep_flat.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

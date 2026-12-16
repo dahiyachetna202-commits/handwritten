@@ -1,0 +1,10 @@
+# TabPFN is used without tuning on the same folds (Section 6.2 of the paper).
+n_configs: 0
+model:
+  variant: tabpfn_v2            # default ensemble of the released model
+  n_ensemble: 4
+  device: cpu
+preprocessing:
+  one_hot_encode: false         # all characteristics are continuous
+budget:
+  forward_passes: 1

@@ -1,0 +1,7 @@
+# Ablation variant: No Stage 1 pretraining
+extends: ../methods/hw_ssdcl.yaml
+ablation:
+  tag: A10
+  description: "No Stage 1 pretraining"
+  overrides:
+    skip_stage1: true

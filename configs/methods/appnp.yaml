@@ -1,0 +1,11 @@
+# APPNP [Gasteiger et al., 2019]
+extends: ../default.yaml
+method:
+  name: appnp
+  class: "hwssdcl.baselines.gnn_supervised.appnp:APPNPDetector"
+  family: gnn_supervised
+  display: "APPNP [Gasteiger et al., 2019]"
+  search_space: ../search_spaces/gnn_supervised.yaml
+  uses_graph: true
+  uses_stage1: false
+  readout: gated_attention_mil

@@ -1,0 +1,11 @@
+# Fuzzy-clustering hybrid [Ul Rehman & Mitra, 2025]
+extends: ../default.yaml
+method:
+  name: fuzzy_hybrid_ulrehman2025
+  class: "hwssdcl.baselines.recent_handwriting.fuzzy_hybrid:FuzzyHybridUlRehman2025"
+  family: recent_handwriting
+  display: "Fuzzy-clustering hybrid [Ul Rehman & Mitra, 2025]"
+  search_space: ../search_spaces/ensembles_recent.yaml
+  uses_graph: false
+  uses_stage1: false
+  readout: flat_vector

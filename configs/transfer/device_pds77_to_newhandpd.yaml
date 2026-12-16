@@ -1,0 +1,20 @@
+# Device shift: PDS-77 (digitizing tablet) -> NewHandPD (smart pen).
+# The target records only 3 of the 6 characteristic families; absent families
+# are masked, which after source scaling sets them to the training median -
+# exactly the state family masking produces during pretraining.
+extends: ../methods/hw_ssdcl.yaml
+transfer:
+  mode: device_shift
+  source_cohort: pds77
+  target_cohort: newhandpd
+  encoder: source_fold         # repeated from each of the 50 source-fold models
+  robust_scaler: source
+  unseen_task_rule: mean_source_task_embedding
+  equivalent_tasks:
+    sst: spiral1
+    dst: spiral2
+  mask_absent_families: [temporal, in_air_kinematics, spatial_fluency]
+  inductive: strict
+expected:
+  balanced_accuracy: 76.4
+  cluster_bootstrap_95ci: [1.9, 8.5]
